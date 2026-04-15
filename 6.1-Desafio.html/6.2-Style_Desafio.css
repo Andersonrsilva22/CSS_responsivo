@@ -1,0 +1,145 @@
+/*Desafio We Care CSS*/
+
+*{
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+}
+
+header{
+    margin: 44px 0 144px 76px;
+}
+
+.link-header{
+    font-weight: 600;
+    font-size: 24px;
+    line-height: 29px;
+    color: #989D9C;
+    cursor: pointer;
+    margin-right: 23px;
+}
+
+.logo-image{
+    width: 568px;
+    height: 500px;
+    margin-left: 125px;
+    display: inline-block;
+    
+}
+section{
+    margin-left: 86px;
+    margin-bottom: 120px;
+    display: inline-block;
+}
+
+.button-header{
+    background: #665ae1;
+    border-radius: 20.5px;
+    width: 130px;
+    height: 41px;
+    border: none;
+    font-weight: 600;
+    font-size: 25px;
+    line-height: 29px;
+    color: #FFFFFF;
+    cursor: pointer;
+}
+
+.button-header:hover{
+    opacity: .4;
+}
+
+h1{
+    font-weight: 900px;
+    font-size: 100px;
+    line-height: 122px;
+    color: #515151;
+}
+
+h2{
+    font-weight: 500px;
+    font-size: 58px;
+    line-height: 71px;
+    color: #515151;
+}
+
+p{
+    font-weight: 400px;
+    font-size: 24px;
+    line-height: 28px;
+    color: #848484;
+    width: 515px;  
+    margin-top: 20px;
+    margin-bottom: 32px;
+}
+
+.button-main{
+    background: #adff00;
+    border-radius: 30px;
+    width: 239px;
+    height: 64px;
+    font-weight: bold;
+    font-size: 35px;
+    border: none;
+    cursor: pointer;
+    filter: drop-shadow(0 4px 4px rgba(0, -0, -0, 
+    0.25)
+    );
+}
+
+.button-main:hover{
+    opacity: .5;
+}
+
+@media screen and (max-width:1300px) {
+    .pagina{
+        width: 100%;
+        height: 50%;
+        padding: 0;
+        margin: 0;
+    }
+    .container{
+        display: none;
+    }
+    h1{
+        Width:270px;
+        line-height:90px;
+        font-weight:20px;
+        font-size:60px;
+        line-height:100%; 
+        letter-spacing: 0px;
+        display: block;
+    }
+    h2{
+        Width:280px;
+        line-height:257px;
+        font-weight:50px;
+        margin-top:0px;
+        letter-spacing: 0%;
+        display: block;
+        font-size: 30px;
+        margin-top: -60px;
+    }
+
+    .text{
+        display: none;
+        margin-top: 30px;
+        position:relative;
+    }
+    .button-main{
+        margin-top: -100px;
+    }
+
+
+    img{
+        max-width: 55%;
+        line-height:117px;
+        margin:20px 50px 20px 10px;
+        position:relative;
+
+        
+    }
+    
+}

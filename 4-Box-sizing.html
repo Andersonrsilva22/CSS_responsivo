@@ -1,0 +1,31 @@
+<!-- CSS -- Box-sizing dar preferencia sempre pra border-box pois coloca todas as alterações dentro da caixa, enquanto content-box vai aumentando a caixa e perde a referência-->
+ 
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Box-sizing</title>
+</head>
+    <body>
+        <div class="box">
+            Minha Div
+        </div>
+        
+    </body>
+    <style>
+        *{
+            box-sizing: border-box;    
+        }
+
+        .box{
+            width: 100px;
+            height: 100px;
+            background: #FFA500;
+            padding: 30px;
+            border: 10px solid #0000ff;
+
+        }
+    </style>
+</html>

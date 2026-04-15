@@ -1,0 +1,128 @@
+/* Desafio_2_CSS*/
+
+* {
+    font-family: 'Poppins';
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+header {
+    margin: 50px 0 0 100px;
+    
+}
+
+.link-header {
+    width: 79px;
+    height: 21px;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 21px;
+    text-align: center;
+    text-decoration:underline;
+    letter-spacing: .88px;
+    margin-right: 32px;
+    color: #161A49;
+
+}
+
+img {
+    margin: 70px 200px 0 5px;
+    display: inline-block;
+}
+
+div {
+    width:493px;
+    margin-left: 120px;
+    margin-bottom: 30px;
+    display: inline-block;
+}
+
+.button-header{
+    background: #6dbc43;
+    border-radius: 20px;
+    width: 80px;
+    height: 25px;
+    border: none;
+    text-align: center;
+    font-weight: 600;
+    font-size: 16px;
+    line-height: 0;
+    color: #FFFFff;
+    cursor: pointer;
+}
+
+h1 {
+    font-weight:700px;
+    font-size: 62px;
+    line-height: 82px;
+    letter-spacing: 0.5px;
+    color: #161A49;
+
+}
+
+p {
+    line-height: 28px;
+    font-size: 18px;
+    font-weight: 400px;
+    margin-top: 47px;
+    margin-bottom: 50px;
+    color:#4B505A;
+
+}
+
+.link-main {
+    font-weight: 600;
+    font-size: 20px;
+    line-height: 29px;
+    color: #161A49;
+    cursor: pointer;
+    filter: drop-shadow(3px 3px rgba(20, 200, 0, 
+    0.5)
+    );
+}
+
+@media screen and (max-width:1300px) {
+    .container-top{
+        Width:278px;
+        Height:60px;
+        font-weight:700px;
+        font-size:30px;
+        Line-height:30px;
+        Letter-spacing:0.6px;
+        text-align: center;
+       
+    }
+
+
+    .container-botton{
+        Width:312px;
+        line-height:288px;
+        display: flex;
+        flex-direction: column-reverse;
+        position: absolute;
+        margin-top: 197%;
+        margin-left: 10px;
+
+    }
+    .link-header{
+        
+        Width:61px;
+        line-height:18px;
+        margin-top:6px;
+        margin-left:20px;
+        font-weight: 500px;
+        font-size:12px;
+        line-height: 100%;
+        letter-spacing:1px;
+        display: none;
+    }
+
+    .button-header{
+        margin-left: 360px;
+        margin-top: 10px;
+
+        
+    }
+  
+}
